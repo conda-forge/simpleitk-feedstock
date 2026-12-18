@@ -1,4 +1,4 @@
-{% set version = "2.5.8" %}
+{% set version = "2.6.0" %}
 
 package:
   name: simpleitk
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/SimpleITK/SimpleITK/releases/download/v{{ version }}/SimpleITK-{{ version }}.tar.gz
-  sha256: 6189d4930c825241bc523b945e433483891c638181a771832f6a9a6a07c85e91
+  sha256: 2709a5eaf8e81947ad7e7001d198dc8f1578d900c5c1732921215d5d1e461ae0
 
 build:
   number: 0
@@ -27,7 +27,7 @@ requirements:
     - python
     - swig-abi
     - pip
-    - setuptools                             # [py >= 313]
+    - scikit-build-core >=1.0
     - libsimpleitk ={{ version }}
     - libitk-devel
 

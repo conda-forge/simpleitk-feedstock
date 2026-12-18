@@ -34,4 +34,4 @@ if errorlevel 1 (
 )
 
 REM Package step
-"%PYTHON%" -m pip install .
+"%PYTHON%" -m pip install . --no-deps --no-build-isolation -vv

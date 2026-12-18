@@ -33,4 +33,5 @@ cmake ${CMAKE_ARGS} \
     "${SRC_DIR}"/Wrapping/Python
 
 cmake --build . --config Release
-"${PYTHON}" -m pip install .
+export CMAKE_GENERATOR=Ninja
+"${PYTHON}" -m pip install . --no-deps --no-build-isolation -vv
